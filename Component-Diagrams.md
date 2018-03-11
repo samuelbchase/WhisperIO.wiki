@@ -7,4 +7,4 @@ Client Components
 
 
 Deployment
-// Add deployment diagram here
+![](https://raw.githubusercontent.com/samuelbchase/WhisperIO/master/PhysicalArtifacts/deployment.PNG)
