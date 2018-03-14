@@ -1,4 +1,4 @@
-These are some prototype storyboards of features that are being considered for implementations in WhisperIO 
+These are some prototype storyboards of features that are being considered for implementations in WhisperIO, or old prototypes of features already implemented in WhisperIO. 
 
 Set 1:
 
