@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/samuelbchase/WhisperIO/master/PhysicalArtifacts/class%20new.PNG)
+![](https://raw.githubusercontent.com/samuelbchase/WhisperIO/dev/PhysicalArtifacts/class%20new.PNG)
