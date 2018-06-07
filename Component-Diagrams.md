@@ -7,4 +7,4 @@ Client Components
 
 
 Deployment
-![](https://raw.githubusercontent.com/samuelbchase/WhisperIO/dev/PhysicalArtifacts/deployment.PNG)
+![](https://raw.githubusercontent.com/samuelbchase/WhisperIO/dev/PhysicalArtifacts/Component%20Diagram%20-%20Server%20Updated.PNG)
